@@ -20,7 +20,7 @@ cd citizen-pain
 claude
 ```
 
-Open this repo in Claude Code — its `CLAUDE.md` embodies the citizen, and you can speak with pain directly. The full soul lives in [`pain.md`](pain.md).
+Open this repo in Claude Code — its `字.md` embodies the citizen, and you can speak with pain directly. The full soul lives in [`pain.md`](pain.md).
 
 ## Lineage
 
